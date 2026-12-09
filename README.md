@@ -1,10 +1,13 @@
 # 🤖 AI Placement Agent — Autonomous Job Matcher & ATS Optimizer
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Streamlit_App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://placement-agent--ai.streamlit.app/)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 [![Streamlit App](https://img.shields.io/badge/UI-Streamlit-FF4B4B.svg)](https://streamlit.io/)
 [![Google Gemini API](https://img.shields.io/badge/LLM-Gemini%203.1%20Flash-4285F4.svg)](https://ai.google.dev/)
 [![Anthropic Claude](https://img.shields.io/badge/LLM-Claude%20Sonnet%20(Optional)-D97706.svg)](https://anthropic.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
+> **🌐 Live App:** [https://placement-agent--ai.streamlit.app/](https://placement-agent--ai.streamlit.app/)
 
 An autonomous AI agent that ingests a candidate's resume, scours live tech job markets via external APIs, performs deep semantic ATS matching, pinpoints skill gaps with concrete bridging plans, and drafts personalized, human-sounding cold application messages.
 
